@@ -1,4 +1,4 @@
-# Runahead A\*
+# Runahead A\* 
 
 This repository contains an implementation of the following paper:
 
